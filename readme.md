@@ -68,6 +68,7 @@ Total the charges into the Project and GL Account.
 
 You may need to remind Copilot to update the Admin App.  Often, you can rename `admin-merge.yml` to `admin.yml`.
 
+&nbsp;
 
 # How it Works
 
